@@ -41,15 +41,6 @@ Atuo do front-end ao back-end, priorizando **código limpo**, **boas práticas d
 
 ---
 
-## <img src="https://img.shields.io/badge/-%20-FF7A00?style=flat-square" height="18" /> Estatísticas
-
-<p align="center">
-  <img height="165" src="./profile/stats.svg" alt="Estatísticas do GitHub" />
-  <img height="165" src="./profile/top-langs.svg" alt="Linguagens mais usadas" />
-</p>
-
----
-
 ## <img src="https://img.shields.io/badge/-%20-FF7A00?style=flat-square" height="18" /> Como trabalho
 
 | ✅ Valorizo | 🚫 Evito |
