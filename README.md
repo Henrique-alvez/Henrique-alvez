@@ -15,28 +15,31 @@
 ---
 
 ## <img src="https://img.shields.io/badge/-%20-FF7A00?style=flat-square" height="18" /> Sobre mim
+# 👨‍💻 Sobre mim
 
-Sou **desenvolvedor web full stack**, focado na criação de aplicações modernas, performáticas e escaláveis.
-Atuo do front-end ao back-end, priorizando **código limpo**, **boas práticas de arquitetura** e **entregas com impacto real** para o negócio.
+Sou estudante de **Desenvolvimento de Software** e desenvolvedor web, apaixonado por tecnologia e programação.
 
-- 💼 Desenvolvimento de sistemas web sob medida
-- 🎯 Interfaces objetivas, responsivas e acessíveis
-- 🏗️ Arquitetura preparada para crescimento
-- 📚 Em constante evolução técnica
+Tenho interesse em criar soluções digitais que unam **funcionalidade, desempenho e boa experiência do usuário**. Busco evoluir constantemente minhas habilidades, aplicando boas práticas de desenvolvimento e transformando ideias em aplicações reais.
 
+### 🚀 O que faço
+- 💻 Desenvolvimento de sistemas e aplicações web
+- 🎨 Criação de interfaces modernas, responsivas e intuitivas
+- 🏗️ Código limpo, organização e boas práticas de arquitetura
+- 📚 Aprendizado contínuo e evolução técnica
+
+### 🎯 Meu objetivo
+Desenvolver soluções eficientes, seguras e preparadas para crescer, gerando valor para pessoas e negócios.
 ---
 
 ## <img src="https://img.shields.io/badge/-%20-FF7A00?style=flat-square" height="18" /> Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,next,nodejs,nestjs,tailwind,postgres,git,github&perline=12" alt="Stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,,git,github&perline=12" alt="Stack" />
 </p>
 
 | Área | Ferramentas |
 |------|-------------|
-| **Front-end** | HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS |
-| **Back-end** | Node.js, NestJS, APIs REST |
-| **Banco de dados** | PostgreSQL |
+| **Front-end** | HTML, CSS, JavaScript, TypeScript
 | **Ferramentas** | Git, GitHub |
 
 ---
