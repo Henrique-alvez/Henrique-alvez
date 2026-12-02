@@ -44,8 +44,8 @@ Atuo do front-end ao back-end, priorizando **código limpo**, **boas práticas d
 ## <img src="https://img.shields.io/badge/-%20-FF7A00?style=flat-square" height="18" /> Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Henrique-alvez&show_icons=true&hide_border=false&bg_color=0d1117&title_color=FF7A00&icon_color=FF7A00&text_color=C9D1D9&border_color=30363d" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Henrique-alvez&layout=compact&bg_color=0d1117&title_color=FF7A00&text_color=C9D1D9&border_color=30363d" alt="Top Languages" />
+  <img height="165" src="./profile/stats.svg" alt="Estatísticas do GitHub" />
+  <img height="165" src="./profile/top-langs.svg" alt="Linguagens mais usadas" />
 </p>
 
 ---
