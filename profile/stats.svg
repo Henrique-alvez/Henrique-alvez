@@ -1,15 +1,22 @@
-
-    <svg width="576.5"  height="120" viewBox="0 0 576.5 120" fill="#0d1117" xmlns="http://www.w3.org/2000/svg">
-    <style>
-    .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #FF7A00 }
-    .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #C9D1D9 }
-    .gray { fill: #858585 }
-    </style>
-    <rect x="0.5" y="0.5" width="575.5" height="99%" rx="4.5" fill="#0d1117" stroke="#30363d"/>
-    <text x="25" y="45" class="text">Something went wrong! file an issue at https://tiny.one/readme-stats</text>
-    <text data-testid="message" x="25" y="55" class="text small">
-      <tspan x="25" dy="18">Resource not accessible by integration</tspan>
-      <tspan x="25" dy="18" class="gray">OK</tspan>
-    </text>
-    </svg>
-  
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="165" viewBox="0 0 420 165" role="img" aria-label="Estatísticas do GitHub">
+  <style>
+    .t { font: 600 17px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #FF7A00; }
+    .l { font: 400 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #C9D1D9; }
+    .v { font: 700 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #C9D1D9; }
+    .m { font: 400 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #8b949e; }
+  </style>
+  <rect x="0.5" y="0.5" rx="6" width="419" height="164" fill="#0d1117" stroke="#30363d"/>
+  <text x="25" y="35" class="t">Estatísticas do GitHub</text>
+  <circle cx="31" cy="66" r="4" fill="#FF7A00"/>
+  <text x="45" y="70" class="l">Repositórios públicos:</text>
+  <text x="395" y="70" class="v" text-anchor="end">10</text>
+  <circle cx="31" cy="90" r="4" fill="#FF7A00"/>
+  <text x="45" y="94" class="l">Estrelas recebidas:</text>
+  <text x="395" y="94" class="v" text-anchor="end">0</text>
+  <circle cx="31" cy="114" r="4" fill="#FF7A00"/>
+  <text x="45" y="118" class="l">Linguagens utilizadas:</text>
+  <text x="395" y="118" class="v" text-anchor="end">3</text>
+  <circle cx="31" cy="138" r="4" fill="#FF7A00"/>
+  <text x="45" y="142" class="l">No GitHub desde:</text>
+  <text x="395" y="142" class="v" text-anchor="end">2025</text>
+</svg>
