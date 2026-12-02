@@ -7,6 +7,7 @@ on:
   push:
     paths:
       - ".github/workflows/readme-stats.yml"
+      - "scripts/generate-cards.mjs"
 
 permissions:
   contents: write
@@ -15,27 +16,23 @@ jobs:
   cards:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Baixar repositório
+        uses: actions/checkout@v4
 
-      - name: Gerar card de estatísticas
-        uses: readme-tools/github-readme-stats-action@v1
+      - name: Instalar Node.js
+        uses: actions/setup-node@v4
         with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&locale=pt-br&bg_color=0d1117&title_color=FF7A00&icon_color=FF7A00&text_color=C9D1D9&border_color=30363d
-          path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          node-version: 20
 
-      - name: Gerar card de linguagens
-        uses: readme-tools/github-readme-stats-action@v1
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&locale=pt-br&bg_color=0d1117&title_color=FF7A00&text_color=C9D1D9&border_color=30363d
-          path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Gerar cards
+        run: node scripts/generate-cards.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
 
-      - name: Commit dos cards
+      - name: Salvar cards no repositório
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/
           git diff --staged --quiet || (git commit -m "chore: atualiza cards do README" && git push)
