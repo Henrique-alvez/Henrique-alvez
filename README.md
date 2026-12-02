@@ -48,10 +48,6 @@ Atuo do front-end ao back-end, priorizando **código limpo**, **boas práticas d
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Henrique-alvez&layout=compact&bg_color=0d1117&title_color=FF7A00&text_color=C9D1D9&border_color=30363d" alt="Top Languages" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Henrique-alvez&background=0d1117&border=30363d&ring=FF7A00&fire=FF7A00&currStreakLabel=FF7A00&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8b949e&locale=pt_br" alt="GitHub Streak" />
-</p>
-
 ---
 
 ## <img src="https://img.shields.io/badge/-%20-FF7A00?style=flat-square" height="18" /> Como trabalho
