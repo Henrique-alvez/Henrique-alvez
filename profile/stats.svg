@@ -9,7 +9,7 @@
   <text x="25" y="35" class="t">Estatísticas do GitHub</text>
   <circle cx="31" cy="66" r="4" fill="#FF7A00"/>
   <text x="45" y="70" class="l">Repositórios públicos:</text>
-  <text x="395" y="70" class="v" text-anchor="end">10</text>
+  <text x="395" y="70" class="v" text-anchor="end">11</text>
   <circle cx="31" cy="90" r="4" fill="#FF7A00"/>
   <text x="45" y="94" class="l">Estrelas recebidas:</text>
   <text x="395" y="94" class="v" text-anchor="end">0</text>
